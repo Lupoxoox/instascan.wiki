@@ -50,17 +50,19 @@ if saving, a folder with the same name as the files will be created.
 
 the name with which to save the files will be entered by the user
 
-/////////////////////////////////////////////////////
-//////////SAVE FUNCTION///////////
+#### SAVE FUNCTION
 
 Do you want to save to a file? (y/n): y
 
 ///////SAVING OPTION////////
 
-1) -oA Stores the results in all available formats starting with the name of filename filename.
-2) -oN Stores the results in normal format with the name filename.
-3) -oG Stores the results in grepable format with the name of filename.
-4) -oX Stores the results in XML format with the name of filename.
+*1) -oA Stores the results in all available formats starting with the name of filename filename.*
+
+*2) -oN Stores the results in normal format with the name filename.*
+
+*3) -oG Stores the results in grepable format with the name of filename.*
+
+*4) -oX Stores the results in XML format with the name of filename.*
 
 ///////CHOOSE FILE NAME////////
 
@@ -79,3 +81,6 @@ Select the file type (e.g., 1 2 for multiple options): 1
 
 Generated command: nmap 192.168.1.0/24 -sS    -oA filename/filename
 Do you want to run the command? (y/n): 
+
+i will update this page soon.
+thank you for visit my repo
